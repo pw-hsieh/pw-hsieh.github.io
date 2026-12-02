@@ -429,8 +429,8 @@
     .featured-media {
       flex: 1 1 0;       /* 讓裡面的所有元素均分空間 */
       min-width: 0;      /* 防止影片/圖片原生尺寸撐開容器導致換行 */
-      height: 150px;     /* 👈 自由指定你想要的固定高度 */
-      object-fit: fill; /* 保持畫面比例填滿指定長寬，絕不拉伸變形 */
+      height: 150px;     /* 👈 自由指定想要的固定高度 */
+      object-fit: fill; /* 保持畫面比例填滿指定長寬，不拉伸變形 */
       background-color: #fff;
       border-radius: 6px;
       display: block;
@@ -660,10 +660,14 @@
       -->
 
         <!--
-          新增論文：複製一整個 <li>...</li> 區塊放到 <ol> 裡，修改內容即可（編號會自動產生）。
-          * 表示通訊作者。
+          新增論文：複製一整個 <li>...</li> 區塊放到 <ol> 裡
         -->
         <ol class="pub-list">
+           <li>
+            <b class="pub-title">Adaptive CNN-Transformer feature fusion U-Net with geodesic active	contour regularization for medical image segmentation</b>
+            Po-Wen Hsieh*, Jeng-Ting Jiang, and Suh-Yuh Yang<br>
+            <span class="pub-venue">preprint, 2026.</span>
+          </li>
           <li>
             <b class="pub-title">Energy-decaying MBO-type scheme for variational image segmentation with intensity inhomogeneity and noise</b>
             Po-Wen Hsieh* and Suh-Yuh Yang<br>
@@ -885,11 +889,20 @@
         
         <div class="recruit-card">
           <span class="tag">招生狀態</span>
-          <span>Lab 116 學年：博士生 0/1、碩士生 0/2</span>
+          <span>Lab 116 學年：博士生 1/1、碩士生 0/2</span>
         </div>
 
         <ul class="student-list">
-          <li><span class="student-date">present</span><span><span class="degree">MS student</span> <span class="student-name">子誠</span> <span class="student-name">杬勳</span> <span class="student-name">惠婷</span> <span class="student-name">羽彤</span> </span></li>
+          <li>
+            <span class="student-date">present</span>
+            <span>
+              <span class="degree">MS students</span>
+              <span class="student-name">子誠</span>
+              <span class="student-name">杬勳</span>
+              <span class="student-name">惠婷</span>
+              <span class="student-name">羽彤</span>
+            </span>
+          </li>
           <li><span class="student-date">present</span><span><span class="degree">MS student</span><span class="student-name">政霆</span>: A Transformer-CNN U-Net regularized by geodesic active contours for image segmentation<br><span class="award">2026 科技論文競賽碩博組第二名</span></span></li> 
           <li><span class="student-date">2026/06</span><span><span class="degree">MS</span><span class="student-name">宜娉</span> Retinex-based low-light image enhancement via illumination fusion and adaptive low-rank denoising of reflectance</span></li>
           <li><span class="student-date">2025/06</span><span><span class="degree">MS</span><span class="student-name">岱華</span> Single-image inpainting via sparse representation and color-vectorized dictionary learning<br><span class="award">2025 TWSIAM 碩士組海報論文獎</span><span class="award">2025 科技論文競賽碩博組第二名</span></span></li>
